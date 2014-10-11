@@ -31,3 +31,32 @@ Like so:
 > cd ..; rm -rf apidocs; cp -dpr build-apidox/apidocs .
 
 > git commit -m "update apidox" . && git push
+
+### Announcing
+Email an announcement to [libical-interest@lists.infradead.org](mailto:libical-interest@lists.infradead.org)
+
+Here's a sample announcement
+
+> Announcing Libical 1.0.1
+> This is the first bugfix release for Libical 1.0.0
+
+> Highlights of this Release:
+>  * highlight1
+>  * highlight2
+>  * highlight3
+
+> The source code can be found on GitHub at:
+> https://github.com/libical/libical
+
+> Tarballs and zipballs for v1.0.1 are available from:
+> https://github.com/libical/libical/releases
+
+> Libical is an Open Source implementation of the iCalendar protocols
+> and protocol data units. The iCalendar specification describes how
+> calendar clients can communicate with calendar servers so users can
+> store their calendar data and arrange meetings with other users. 
+
+> Libical implements RFC2445, RFC2446 and some of RFC2447.
+
+> For more information about Libical, please visit
+> [http://libical.github.io/libical/](http://libical.github.io/libical/)
