@@ -20,15 +20,15 @@ Make sure you have [Doxygen](http://www.doxygen.org) installed; else this will f
 
 Like so:
 
-> git checkout master
+> git checkout 1.0 #your stable branch
 
 > mkdir build-apidox; cd build-apidox
 
-> make docs
+> cmake .. && make docs
 
 > git checkout gh-pages
 
-> cd ..; rm -rf apidocs; cp -dpr build-apidox/apidocs .
+> cd ..; rm -rf apidocs; cp -dpr build-apidox/apidocs/html apidocs
 
 > git commit -m "update apidox" . && git push
 
