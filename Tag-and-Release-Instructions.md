@@ -15,6 +15,10 @@
 ### Make a Release on Github
 Go to https://github.com/libical/libical releases and make an official release. Push the "Draft a new release" button.
 
+Create a new tarball using git archive and add this the release (at the bottom of the page you will see a legend: "Attach images by dragging & dropping,  selecting them, or pasting from the clipboard.")
+
+> git archive --format=tar --prefix=libical-1.0.1/ v1.0.1 | gzip > libical-1.0.1.tar.gz
+
 ### New APIDOX
 Make sure you have [Doxygen](http://www.doxygen.org) installed; else this will fail.
 
