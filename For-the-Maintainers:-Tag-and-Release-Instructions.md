@@ -1,5 +1,5 @@
 ### Preparations Checklist
-* update zoneinfo, if needed
+* [[update zoneinfo|For-the-Maintainers:-Update-Zoneinfo]], if needed
 * Builds ok on all supported platforms (no Travis fails)
 * Passes all regression tests
 * Fix all compile warnings
