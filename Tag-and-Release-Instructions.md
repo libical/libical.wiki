@@ -1,9 +1,10 @@
 ### Preparations Checklist
+* update zoneinfo, if needed
 * Builds ok on all supported platforms (no Travis fails)
 * Passes all regression tests
 * Fix all compile warnings
 * Do a Coverity Scan
-* Do an ABI Compliance Check
+* Do an ABI Compliance Check (may not be needed for major releases, but useful nonetheless)
 * Make sure ReleaseNotes.txt is up-to-date
 * Make sure the LIBICAL_LIB_*_VERSION values in the top-level CMakeLists.txt is up-to-date
 
