@@ -10,9 +10,10 @@ This means:
 4. No serious [Coverity Scan](http://scan.coverity.com) issues
 5. No [Krazy](https://github.com/Krazy-collection/krazy) issues
 6. No failed regression tests
-7. Coding Style is very strictly enforced.
+7. Coding Style is very strictly enforced
 8. (A goal) API documentation must be complete
-9. Other stuff as I think of it
+9. Each source file must have a proper license and copyright header (Krazy tests for this)
+10. Other stuff as I think of it
 
 We want to be as portable as possible. We welcome ports to platforms we haven't encountered previously.
 
