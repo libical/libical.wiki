@@ -18,3 +18,17 @@ This page describes how to use the vzic program to update the libical builtin zo
 4. make -B
 
 ### Running vzic ###
+1. Run ./vzic
+
+The output is placed in the zoneinfo subdirectory by default, but you can use the --output-dir options to set another toplevel output directory.
+
+You'll probably see some warning messages but not sure what to do about those.
+
+### Merging Changes to the Master Set of VTIMEZONES ###
+1. Edit vzic-merge.pl and change the $MASTER_ZONEINFO_DIR and $NEW_ZONEINFO_DIR variables as required.
+2. Run ./vzic-merge.pl
+3. _**You must add the new timezones in the zones.tab file by hand.**_
+4. diff the new zones.tab versus the current zones.tab
+
+### Testing ###
+1. run 'make test-vzic' and then run ./test-vzic
