@@ -41,7 +41,7 @@ By the way, [cppcheck](http://cppcheck.sourceforge.net) is another tool I like f
 
 #### Coding Style ####
 
-[[Coding Style|For-the-Developer:-Coding-Style]] is enforced.
+[[Coding Style|For-the-Developers:-Coding-Style]] is enforced.
 
 #### API Documentation ####
 
