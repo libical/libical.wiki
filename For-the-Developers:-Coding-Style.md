@@ -8,7 +8,7 @@ Follow these Coding Style Rules. Strictly Enforced.  The relevant GNU indent opt
 * Do not put a space after every ’(’ and before every ’)’ (-nprs)
 * Do not put space after the function in function calls (-npcs)
 * Do not put a space after cast operators (-ncs)
-* Do not put a spaced between '#' and preprocessor directives (-nlps)
+* Do not put a space between '#' and preprocessor directives (-nlps)
 * Put braces on line with if, etc. (-br)
 * Cuddle else and preceding ‘}’ (-ce)
 * Put the type of a procedure on the same line as its name (-npsl)
