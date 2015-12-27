@@ -3,6 +3,7 @@
 * Builds ok on all supported platforms (no Travis fails)
 * Passes all regression tests
 * Fix all compile warnings
+* Fix all Krazy, splint warnings
 * Do a Coverity Scan
 * Do an ABI Compliance Check (may not be needed for major releases, but useful nonetheless)
 * Make sure ReleaseNotes.txt is up-to-date
