@@ -9,6 +9,9 @@
 * Make sure ReleaseNotes.txt is up-to-date
 * Make sure the LIBICAL_LIB_*_VERSION values in the top-level CMakeLists.txt is up-to-date
 
+### Branch
+If a major or minor release make sure to branch.
+
 ### Create the Tag
 > git tag -m "Libical X.Y.Z" vX.Y.Z
 
@@ -19,7 +22,7 @@ Go to https://github.com/libical/libical releases and make an official release. 
 
 Create a new tarball using git archive and add this the release (at the bottom of the page you will see a legend: "Attach images by dragging & dropping,  selecting them, or pasting from the clipboard.")
 
-> git archive --format=tar --prefix=libical-1.0.1/ v1.0.1 | gzip > libical-1.0.1.tar.gz
+> git archive --format=tar --prefix=libical-2.0.0/ v2.0.0 | gzip > libical-2.0.0.tar.gz
 
 ### New APIDOX
 Make sure you have [Doxygen](http://www.doxygen.org) installed; else this will fail.
