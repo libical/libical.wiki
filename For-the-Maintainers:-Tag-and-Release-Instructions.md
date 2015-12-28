@@ -29,7 +29,7 @@ Make sure you have [Doxygen](http://www.doxygen.org) installed; else this will f
 
 Like so:
 
-> git checkout 1.0 #your stable branch
+> git checkout 2.0 #your stable branch
 
 > mkdir build-apidox; cd build-apidox
 
@@ -40,6 +40,8 @@ Like so:
 > cd ..; rm -rf apidocs; cp -dpr build-apidox/apidocs/html apidocs
 
 > git commit -m "update apidox" . && git push
+
+view it on http://libical.github.io/libical/apidocs/index.html
 
 ### Announcing
 Email an announcement to [libical-interest@lists.infradead.org](mailto:libical-interest@lists.infradead.org)
