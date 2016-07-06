@@ -6,7 +6,7 @@ This page is for helping people build libical for various platforms and compiler
 Add the following inside CMakeList.txt:
 
     set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -arch armv7")
-    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -arch armv7”)
+    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -arch armv7")
 
 Then run cmake ..
 
