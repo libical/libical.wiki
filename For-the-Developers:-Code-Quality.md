@@ -35,6 +35,8 @@ We use [Splint](https://www.splint.org) for lint checking our source code.  I'd 
 
 We're grateful to the good folks at [Coverity](https://coverity.com) for giving the FOSS world free access to their wonderful static analysis tool, Coverity Scan.  As a goal, I'd like to get the number of Coverity Scan issues down to zero.  It might take a few major releases to get there.
 
+[scan-build](http://clang-analyzer.llvm.org/scan-build.html) is also good for static analysis checking but I've seen quite some false positives.  Good for a free tool, however.
+
 By the way, [cppcheck](http://cppcheck.sourceforge.net) is another tool I like for static code analysis.  Occasionally we should run cppcheck as well.
 
 #### Krazy Analysis ####
