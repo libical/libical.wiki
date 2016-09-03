@@ -8,12 +8,13 @@ This means:
 2. No compiler warnings allowed using "strict" (strict being a relative term) compiler warning options
 3. No [splint](http://www.splint.org) issues using -weak checking
 4. No serious [Coverity Scan](http://scan.coverity.com) issues
-5. No [Krazy](https://github.com/Krazy-collection/krazy) issues
-6. No failed regression tests
-7. Coding Style is very strictly enforced
-8. (A goal) API documentation must be complete
-9. Each source file must have a proper license and copyright header (Krazy tests for this)
-10. Other stuff as I think of it
+5. No serious [scan-build](http://clang-analyzer.llvm.org/scan-build.html) issues
+6. No [Krazy](https://github.com/Krazy-collection/krazy) issues
+7. No failed regression tests
+8. Coding Style is very strictly enforced
+9. (A goal) API documentation must be complete
+10. Each source file must have a proper license and copyright header (Krazy tests for this)
+11. Other stuff as I think of it
 
 We want to be as portable as possible. We welcome ports to platforms we haven't encountered previously.
 
@@ -23,7 +24,8 @@ See the top-level CMakeLists.txt for the options we use for each compiler.  Expe
 
 #### Continuous Integration ####
 
-We use [Travis](https://travis-ci.org) to perform CI for libical.  At this time however, Travis only supports gcc and clang on Linux and MacOS. Yes, it would be nice to have a Windows CI too.  Feel free to contact us if you have a tiny bit of spare cpu cycles for libical on Windows.
+We use [Travis](https://travis-ci.org/libical/libical) to perform CI for libical on Linux and OSX.
+For Windows we use the [Appveyor](https://ci.appveyor.com/project/winterz/libical) CI
 
 #### Lint Checking ####
 
