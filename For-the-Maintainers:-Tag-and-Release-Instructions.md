@@ -45,6 +45,8 @@ Like so:
 
 view it on http://libical.github.io/libical/apidocs/index.html
 
+> add the generated build-apidox/libical.tag file to the github release
+
 ### Announcing
 Email an announcement to [libical-interest@lists.infradead.org](mailto:libical-interest@lists.infradead.org)
 
