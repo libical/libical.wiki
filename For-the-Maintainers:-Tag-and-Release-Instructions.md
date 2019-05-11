@@ -7,7 +7,7 @@
 * Do a Coverity Scan
 * Fix all problems found by Clang-analyzer (scan-build)
 * Compile with -DADDRESS_SANITIZER and run make test and fix any memory problems found
-* Do an ABI Compliance Check (may not be needed for major releases, but useful nonetheless)
+* Do an [[ABI Compliance Check|For-the-Maintainers:-ABI Compliance]] (may not be needed for major releases, but useful nonetheless)
 * Make sure ReleaseNotes.txt is up-to-date
 * Make sure the LIBICAL_LIB_*_VERSION values in the top-level CMakeLists.txt is up-to-date
 
