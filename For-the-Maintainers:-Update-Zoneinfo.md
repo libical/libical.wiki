@@ -2,20 +2,24 @@
 This page describes how to use the vzic program to update the libical builtin zoneinfo database.
 
 ### Preparations ###
-1. clone vzic some place.  git clone git@github.com:libical/vzic.git
+1. clone vzic some place
+
+        git clone git@github.com:libical/vzic.git
 
 2. Retrieve the most recent tzdata from IANA from http://www.iana.org/time-zones<br>
-    Look for a gzip-compressed tar file (a "tarball") named tzdata2019a.tar.gz, for example.
+    Look for a gzip-compressed tar file (a "tarball") named tzdata2019a.tar.gz, for example.<br>
+    Save the tarball into your Downloads folder.
 
 3. Uncompress and untar the "tarball" file into the vzic folder:
+
         % cd vzic
         % mkdir tzdata2019a
         % cd tzdata2019a; tar xvfz ~/Downloads/tzdata2019a.tar.gz; cd ..
 
 ### Building vzic ###
 1. cd vzic
-3. edit the top-level Makefile. you'll probably need to modify the OLSON_DIR variable, but otherwise nothing else should need to be changed, unless you need a different PRODUCT_ID or TZID_PREFIX.
-4. make -B
+2. edit the top-level Makefile. you'll probably need to modify the OLSON_DIR variable, but otherwise nothing else should need to be changed, unless you need a different PRODUCT_ID or TZID_PREFIX.
+3. make -B
 
 ### Running vzic ###
 2. Run ./vzic
