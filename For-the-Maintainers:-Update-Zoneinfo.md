@@ -22,7 +22,7 @@ This page describes how to use the vzic program to update the libical builtin zo
 3. make -B
 
 ### Running vzic ###
-2. Run ./vzic
+Run ./vzic
 
 The output is placed in the zoneinfo subdirectory by default, but you can use the --output-dir options to set another toplevel output directory.
 
