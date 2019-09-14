@@ -75,3 +75,12 @@ Here's a sample announcement
 
 > For more information about Libical, please visit
 > [http://libical.github.io/libical/](http://libical.github.io/libical/)
+
+### Prepare for Next Release
+
+#### If a patch-level release
+
+Increase the LIBICAL_LIB_PATCH_VERSION value in the top-level CMakeLists.txt
+
+Add an "UNRELEASED" section at the top of ReleaseNotes.txt
+
