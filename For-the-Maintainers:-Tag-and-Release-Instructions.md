@@ -31,7 +31,7 @@ Make sure you have [Doxygen](http://www.doxygen.org) installed; else this will f
 
 Like so:
 
-> git checkout 2.0 #your stable branch
+> git checkout 3.0 #your stable branch
 
 > mkdir build-apidox; cd build-apidox
 
@@ -40,6 +40,8 @@ Like so:
 > git checkout gh-pages
 
 > cd ..; rm -rf apidocs; cp -dpr build-apidox/apidocs/html apidocs
+
+> git add apidocs  #make sure to include any newly generated files
 
 > git commit -m "update apidox" . && git push
 
