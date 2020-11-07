@@ -33,12 +33,13 @@ You'll probably see some warning messages but not sure what to do about those.
 2. Run ./vzic-merge.pl
 3. _**You must add the new timezones in the zones.tab file by hand.**_
 
-   cd to the git repo (i.e. the value of MASTER_ZONEINFO_DIR)<br>
+   cd to the libical git repo (i.e. the value of MASTER_ZONEINFO_DIR)<br>
    run git status<br># 
    look for new .ics files to be added
-4. diff the new from vzic/zoneinfo/zones.tab versus the updated zones.tab in the git repo
+4. diff the new from vzic/zoneinfo/zones.tab versus the updated zones.tab in the libical git repo
 
     copy lines from the new vzic/zoneinfo/zones.tab that are new (or differ) from the git repo version
 
 ### Testing ###
 1. run 'make test-vzic' and then run ./test-vzic
+2. run the libical test-suite (./scripts/buildtests.sh)
