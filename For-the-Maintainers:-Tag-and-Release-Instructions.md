@@ -20,7 +20,7 @@ If a major or minor release make sure to branch.
 > git push --tags
 
 ### Make a Release on Github
-Go to https://github.com/libical/libical releases and make an official release. Push the "Draft a new release" button.
+Go to https://github.com/libical/libical/releases and make an official release. Push the "Draft a new release" button.
 
 Create a new tarball using git archive and add this the release (at the bottom of the page you will see a legend: "Attach images by dragging & dropping,  selecting them, or pasting from the clipboard.")
 
