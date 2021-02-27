@@ -29,14 +29,13 @@ The output is placed in the zoneinfo subdirectory by default, but you can use th
 You'll probably see some warning messages but not sure what to do about those.
 
 ### Merging Changes to the Master Set of VTIMEZONES ###
-1. Edit vzic-merge.pl and change the $MASTER_ZONEINFO_DIR and $NEW_ZONEINFO_DIR variables as required.
-2. Run ./vzic-merge.pl
-3. _**You must add the new timezones in the zones.tab file by hand.**_
+1. Run ./vzic-merge.pl --master-zoneinfo-dir=/home/allen/projects/libical/libical/zoneinfo --new-zoneinfo-dir=/home/allen/projects/libical/vzic/zoneinfo
+2. _**You must add the new timezones in the zones.tab file by hand.**_
 
-   cd to the libical git repo (i.e. the value of MASTER_ZONEINFO_DIR)<br>
+   cd to the libical git repo (eg. /home/allen/projects/libical/libical/zoneinfo)<br>
    run git status<br># 
    look for new .ics files to be added
-4. diff the new from vzic/zoneinfo/zones.tab versus the updated zones.tab in the libical git repo
+3. diff the new from vzic/zoneinfo/zones.tab versus the updated zones.tab in the libical git repo
 
     copy lines from the new vzic/zoneinfo/zones.tab that are new (or differ) from the git repo version
 
