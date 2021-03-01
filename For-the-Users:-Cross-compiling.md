@@ -8,7 +8,7 @@ Libical can cross-compile ok if you disable building libical-glib by passing -DI
 If you want/need libical-glib for your cross-compile then:
 
 * build and install a native build of libical into (for example) /usr/local
-* then pass -DIMPORT_GLIB_SRC_GENERATOR=/usr/local/lib64/cmake/LibIcal/GlibSrcGenerator.cmake to CMake for the cross-compile build.
+* then pass -DIMPORT_ICAL_GLIB_SRC_GENERATOR=/usr/local/lib64/cmake/LibIcal/GlibSrcGenerator.cmake to CMake for the cross-compile build.
 
 Read the [cmake-toolchains](https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html) documentation to help you write your own Toolchain file if needed.
 
