@@ -40,5 +40,5 @@ You'll probably see some warning messages but not sure what to do about those.
     copy lines from the new vzic/zoneinfo/zones.tab that are new (or differ) from the git repo version
 
 ### Testing ###
-1. run 'make test-vzic' and then run ./test-vzic
+1. run 'make test-vzic' and then run ./test-vzic  (make sure libical is installed to /usr/local)
 2. run the libical test-suite (./scripts/buildtests.sh)
