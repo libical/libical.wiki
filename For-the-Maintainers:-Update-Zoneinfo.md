@@ -18,8 +18,10 @@ This page describes how to use the vzic program to update the libical builtin zo
 
 ### Building vzic ###
 1. cd vzic
-2. edit the top-level Makefile. you'll probably need to modify the OLSON_DIR variable, but otherwise nothing else should need to be changed, unless you need a different PRODUCT_ID or TZID_PREFIX.
-3. make -B
+2. make -B OLSON_DIR=tzdata2019a
+
+pass PRODUCT_ID and TZID_PREFIX as necessary (shouldn't)
+or you could edit the top-level Makefile
 
 ### Running vzic ###
 Run ./vzic
