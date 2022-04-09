@@ -27,27 +27,8 @@ Create a new tarball using git archive and add this the release (at the bottom o
 > git archive --format=tar --prefix=libical-2.0.0/ v2.0.0 | gzip > libical-2.0.0.tar.gz
 
 ### New APIDOX
-Make sure you have [Doxygen](http://www.doxygen.org) installed; else this will fail.
 
-Like so:
-
-> git checkout 3.0 #your stable branch
-
-> mkdir build-apidox; cd build-apidox
-
-> cmake .. && make docs
-
-> git checkout gh-pages
-
-> cd ..; rm -rf apidocs; cp -dpr build-apidox/apidocs/html apidocs
-
-> git add apidocs  #make sure to include any newly generated files
-
-> git commit -m "update apidox" . && git push
-
-view it on http://libical.github.io/libical/apidocs/index.html
-
-> add the generated build-apidox/libical.tag file to the github release
+Follow the instructions for the [[API Documentation|API Documentation]]
 
 ### Announcing
 Email an announcement to [libical-interest@lists.infradead.org](mailto:libical-interest@lists.infradead.org)
