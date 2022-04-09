@@ -1,4 +1,4 @@
-## New API Dox
+# API Documentation
 
 Make sure you have Doxygen installed; else this will fail.
 
