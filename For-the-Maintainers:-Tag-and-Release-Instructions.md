@@ -28,7 +28,7 @@ Create a new tarball using git archive and add this the release (at the bottom o
 
 ### New APIDOX
 
-Follow the instructions for the [[API Documentation|Updating-the-API-Documentation-Pages]]
+Follow the instructions for the [[API Documentation|For-the-Maintainers:-Updating-the-API-Documentation-Pages]]
 
 ### Announcing
 Email an announcement to [libical-interest@lists.infradead.org](mailto:libical-interest@lists.infradead.org)
