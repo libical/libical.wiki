@@ -1,0 +1,23 @@
+## New API Dox
+
+Make sure you have Doxygen installed; else this will fail.
+
+Like so:
+
+    git checkout 3.0 #your stable branch
+
+    mkdir build-apidox; cd build-apidox
+
+    cmake .. && make docs
+
+    git checkout gh-pages
+
+    cd ..; rm -rf apidocs; cp -dpr build-apidox/apidocs/html apidocs
+
+    git add apidocs #make sure to include any newly generated files
+
+    git commit -m "update apidox" . && git push
+
+view it on http://libical.github.io/libical/apidocs/index.html
+
+    add the generated build-apidox/libical.tag file to the github release
