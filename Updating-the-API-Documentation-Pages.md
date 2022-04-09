@@ -18,6 +18,6 @@ Like so:
 
     git commit -m "update apidox" . && git push
 
-view it on http://libical.github.io/libical/apidocs/index.html
+view it on http://libical.github.io/libical/apidocs/index.html  (might take a couple minutes to update)
 
     add the generated build-apidox/libical.tag file to the github release
