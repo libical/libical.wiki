@@ -16,7 +16,7 @@ Like so:
 
     git add apidocs #make sure to include any newly generated files
 
-    git commit -m "update apidox" . && git push
+    git commit -m "update apidox" --no-verify . && git push
 
 view it on http://libical.github.io/libical/apidocs/index.html  (might take a couple minutes to update)
 
