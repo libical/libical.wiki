@@ -49,5 +49,5 @@ You'll probably see some warning messages but not sure what to do about those.
 
 ### Testing ###
 
-1. run 'make test-vzic' and then run ./test-vzic  (make sure libical is installed to /usr/local)
-2. run the libical test-suite (./scripts/buildtests.sh)
+1. run `make test-vzic` and then run `./test-vzic`  (make sure libical is installed to /usr/local)
+2. run the libical test-suite (`./scripts/buildtests.sh`)
