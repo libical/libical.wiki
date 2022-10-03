@@ -30,6 +30,14 @@ Create a new tarball using git archive and add this the release (at the bottom o
 
 Follow the instructions for the [[API Documentation|For-the-Maintainers:-Updating-the-API-Documentation-Pages]]
 
+### New vcpkg port
+
+Follow the [[instructions |For-the-Maintainers:-Updating-the-libical-vcpkg]]
+
+### New Conan package
+
+Follow the [[instructions |For-the-Maintainers:-Updating-the-libical-conan-package]]
+
 ### Announcing
 Email an announcement to [libical-interest@lists.infradead.org](mailto:libical-interest@lists.infradead.org)
 
