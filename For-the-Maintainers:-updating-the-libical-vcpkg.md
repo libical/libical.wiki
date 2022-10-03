@@ -1,0 +1,1 @@
+TODO: document how to update the libical vcpkg port
