@@ -4,7 +4,8 @@
 * Passes all regression tests
 * Fix all compile warnings
 * Fix all Krazy, splint, cppcheck, and clang-tidy warnings
-* Do a Coverity Scan
+* Do a [Coverity Scan](https://scan.coverity.com/projects/libical-libical)
+* Any [Fuzzer problems](https://oss-fuzz.com/testcases?project=libical)?
 * Fix all problems found by Clang-analyzer (scan-build)
 * Compile with -DADDRESS_SANITIZER and run make test and fix any memory problems found
 * Do an [[ABI Compliance Check|For-the-Maintainers:-ABI Compliance]] (may not be needed for major releases, but useful nonetheless)
