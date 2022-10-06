@@ -8,7 +8,7 @@ Like so:
 
     mkdir build-apidox; cd build-apidox
 
-    cmake .. && make docs
+    cmake -G Ninja .. && ninja docs
 
     git checkout gh-pages
 
