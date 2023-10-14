@@ -8,7 +8,6 @@
 * Any [Fuzzer problems](https://oss-fuzz.com/testcases?project=libical)?
 * Fix all problems found by Clang-analyzer (scan-build)
 * Compile with -DADDRESS_SANITIZER and run make test and fix any memory problems found
-* Do an [[ABI Compliance Check|For-the-Maintainers:-ABI Compliance]] (may not be needed for major releases, but useful nonetheless)
 * Make sure ReleaseNotes.txt is up-to-date.  Double-check the release date.
 * Make sure the LIBICAL_LIB_*_VERSION values in the top-level CMakeLists.txt is up-to-date
 
@@ -18,6 +17,9 @@ If a major or minor release make sure to branch.
 ### Create the Tag
 > git tag -m "Libical X.Y.Z" vX.Y.Z
 
+Do an [[ABI Compliance Check|For-the-Maintainers:-ABI Compliance]] (may not be needed for major releases, but useful nonetheless)
+
+if all ok then go ahead and:
 > git push --tags
 
 ### Make a Release on Github
