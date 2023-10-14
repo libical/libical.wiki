@@ -1,6 +1,6 @@
 ### Preparations Checklist
 * [[update zoneinfo|For-the-Maintainers:-Update-Zoneinfo]], if needed
-* Builds ok on all supported platforms (no [Travis](https://travis-ci.org/libical/libical) or [Appveyor](https://ci.appveyor.com/project/winterz/libical) fails)
+* Builds ok on all supported platforms (no [Github Actions](https://github.com/libical/libical/actions) failures)
 * Passes all regression tests
 * Fix all compile warnings
 * Fix all Krazy, splint, cppcheck, and clang-tidy warnings
