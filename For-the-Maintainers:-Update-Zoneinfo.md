@@ -15,24 +15,23 @@ This page describes how to use the vzic program to update the libical builtin zo
 3. Uncompress and untar the "tarball" file into the vzic folder:
 
         cd vzic
-        mkdir tzdata2022d
-        cd tzdata2022d; tar xvfz ~/Downloads/tzdata2022d.tar.gz; cd ..
+        mkdir tzdata2024a
+        cd tzdata2024a; tar xvfz ~/Downloads/tzdata2024a.tar.gz; cd ..
 
 ### Building vzic ###
 
         cd vzic
-        make -B OLSON_DIR=tzdata2022d CREATE_SYMLINK=0 IGNORE_TOP_LEVEL_LINK=0
+        make -B OLSON_DIR=tzdata2024a CREATE_SYMLINK=0 IGNORE_TOP_LEVEL_LINK=0
 
 pass PRODUCT_ID and TZID_PREFIX as necessary (shouldn't be) or you could edit the top-level Makefile
 
 ### Running vzic ###
 
-        cd vzic
         ./vzic
 
 The output is placed in the zoneinfo subdirectory by default, but you can use the --output-dir options to set another toplevel output directory.
 
-You'll probably see some warning messages but not sure what to do about those.
+You'll probably see some warning messages but not sure what to do about those.  The "Modifying RRULE to be compatible with Outlook" warnings are normal and can be ignored.
 
 ### Merging Changes to the Master Set of VTIMEZONES ###
 
@@ -41,7 +40,7 @@ You'll probably see some warning messages but not sure what to do about those.
 2. _**You must add the new timezones in the zones.tab file by hand.**_
 
    cd to the libical git repo (eg. /home/allen/projects/libical/libical/zoneinfo)<br>
-   run `git status` # look for new .ics files to be added
+   run `git status` # look for new .ics files to be added (i.e untracked files in the zoneinfo directory)
 
 3. diff the new from vzic/zoneinfo/zones.tab versus the updated zones.tab in the libical git repo
 
