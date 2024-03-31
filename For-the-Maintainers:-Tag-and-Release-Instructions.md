@@ -42,7 +42,7 @@ Follow the [[instructions |For-the-Maintainers:-Updating-the-libical-vcpkg]]
 Follow the [[instructions |For-the-Maintainers:-Updating-the-libical-conan-package]]
 
 ### Announcing
-Email an announcement to [libical-interest@lists.infradead.org](mailto:libical-interest@lists.infradead.org)
+Open [Git Discussions](https://github.com/libical/libical/discussions) and make the announcement there.
 
 Here's a sample announcement
 
