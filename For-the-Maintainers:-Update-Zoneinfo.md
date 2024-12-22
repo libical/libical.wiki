@@ -15,13 +15,13 @@ This page describes how to use the vzic program to update the libical builtin zo
 3. Uncompress and untar the "tarball" file into the vzic folder:
 
         cd vzic
-        mkdir tzdata2024a
-        cd tzdata2024a; tar xvfz ~/Downloads/tzdata2024a.tar.gz; cd ..
+        mkdir tzdata2024b
+        cd tzdata2024b; tar xvfz ~/Downloads/tzdata2024b.tar.gz; cd ..
 
 ### Building vzic ###
 
         cd vzic
-        make -B OLSON_DIR=tzdata2024a CREATE_SYMLINK=0 IGNORE_TOP_LEVEL_LINK=0
+        make -B OLSON_DIR=tzdata2024b CREATE_SYMLINK=0 IGNORE_TOP_LEVEL_LINK=0
 
 pass PRODUCT_ID and TZID_PREFIX as necessary (shouldn't be) or you could edit the top-level Makefile
 
