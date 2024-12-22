@@ -35,11 +35,11 @@ You'll probably see some warning messages but not sure what to do about those.  
 
 ### Merging Changes to the Master Set of VTIMEZONES ###
 
-1. Run `./vzic-merge.pl --master-zoneinfo-dir=/home/allen/projects/libical/libical/zoneinfo --new-zoneinfo-dir=/home/allen/projects/libical/vzic/zoneinfo`
+1. Run `./vzic-merge.pl --master-zoneinfo-dir=/home/winterz/projects/libical/libical/zoneinfo --new-zoneinfo-dir=/home/winterz/projects/libical/vzic/zoneinfo`
 
 2. _**You must add the new timezones in the zones.tab file by hand.**_
 
-   cd to the libical git repo (eg. /home/allen/projects/libical/libical/zoneinfo)<br>
+   cd to the libical git repo (eg. /home/winterz/projects/libical/libical/zoneinfo)<br>
    run `git status` # look for new .ics files to be added (i.e untracked files in the zoneinfo directory)
 
 3. diff the new from vzic/zoneinfo/zones.tab versus the updated zones.tab in the libical git repo
