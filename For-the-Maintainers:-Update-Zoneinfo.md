@@ -21,6 +21,7 @@ This page describes how to use the vzic program to update the libical builtin zo
 ### Building vzic ###
 
         cd vzic
+        make clean
         make -B OLSON_DIR=tzdata2024b CREATE_SYMLINK=0 IGNORE_TOP_LEVEL_LINK=0
 
 pass PRODUCT_ID and TZID_PREFIX as necessary (shouldn't be) or you could edit the top-level Makefile
