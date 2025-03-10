@@ -17,7 +17,7 @@ If a major or minor release make sure to branch.
 ### Create the Tag
 > git tag -m "Libical X.Y.Z" vX.Y.Z
 
-Do an [[ABI Compliance Check|For-the-Maintainers:-ABI Compliance]] (may not be needed for major releases, but useful nonetheless)
+Do an [[ABI Compliance Check|For-the-Maintainers:-ABI Compliance]] (may not be needed for minor releases, but useful nonetheless)
 
 if all ok then go ahead and:
 > git push --tags
