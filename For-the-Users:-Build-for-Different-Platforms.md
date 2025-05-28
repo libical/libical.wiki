@@ -23,3 +23,9 @@ run make, and make install as noted in the installation from libical.
 use lipo -info to check the generated lib .a files, it will say it is armv7.
 
 Use the same method to generate .a for arm64 and also i386 (for different simulators, etc), and use lipo -create to combine all of the into one FAT.
+
+### iOS MacOS real machine simulator ###
+
+Please see the `build_libical_xcframework.sh` tool at https://github.com/okferret/libical for building xcframework.
+
+For example, see the Swift libical library at https://github.com/okferret/Calendrica
