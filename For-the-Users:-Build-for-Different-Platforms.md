@@ -29,3 +29,5 @@ Use the same method to generate .a for arm64 and also i386 (for different simula
 Please see the `build_libical_xcframework.sh` tool at https://github.com/okferret/libical for building xcframework.
 
 For example, see the Swift libical library at https://github.com/okferret/Calendrica
+
+(ref: https://github.com/libical/libical/issues/898)
