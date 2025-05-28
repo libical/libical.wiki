@@ -12,9 +12,11 @@ Like so:
 
     git checkout gh-pages
 
-    cd ..; rm -rf apidocs; cp -dpr build-apidox/apidocs/html apidocs
+    cd ..; rm -rf v3/apidocs; cp -dpr build-apidox/apidocs/html v3/apidocs
+       OR
+    cd ..; rm -rf v4/apidocs; cp -dpr build-apidox/apidocs/html v4/apidocs
 
-    git add apidocs #make sure to include any newly generated files
+    git add v[34]/apidocs #make sure to include any newly generated files
 
     git commit -m "update apidox" --no-verify . && git push
 
