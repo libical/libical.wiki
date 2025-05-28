@@ -33,6 +33,10 @@ Create a new tarball using git archive and add this the release (at the bottom o
 
 Follow the instructions for the [[API Documentation|For-the-Maintainers:-Updating-the-API-Documentation-Pages]]
 
+### Updating the Book
+
+Follow the instructions for the [[Book|For-the-Maintainers:-Updating-the-Book]]
+
 ### New vcpkg port
 
 Follow the [[instructions |For-the-Maintainers:-Updating-the-libical-vcpkg]]
