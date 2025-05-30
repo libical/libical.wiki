@@ -21,3 +21,5 @@ git push
 
 cd .. && rm -rf build-book
 ```
+
+See https://libical.github.io/libical/book/index.html
