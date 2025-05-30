@@ -1,4 +1,4 @@
-Whenever we want to update the API documentation at http://libical.github.io/libical/apidocs
+Whenever we want to update the API documentation at http://libical.github.io/libical
 
 Make sure you have Doxygen installed; else this will fail.
 
