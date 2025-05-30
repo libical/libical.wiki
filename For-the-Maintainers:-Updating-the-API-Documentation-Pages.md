@@ -4,7 +4,9 @@ Make sure you have Doxygen installed; else this will fail.
 
 Like so:
 
-    git checkout 3.0 #your stable branch
+    git checkout 3.0
+       OR
+    git checkout master
 
     mkdir build-apidox; cd build-apidox
 
@@ -19,6 +21,8 @@ Like so:
     git add v[34]/apidocs #make sure to include any newly generated files
 
     git commit -m "update apidox" --no-verify . && git push
+
+    rm -rf build-apidox
 
 view it on http://libical.github.io/libical/apidocs/index.html  (might take a couple minutes to update)
 
