@@ -24,6 +24,6 @@ Like so:
 
     rm -rf build-apidox
 
-view it on http://libical.github.io/libical/apidocs/index.html  (might take a couple minutes to update)
+view it on http://libical.github.io/libical/index.html  (might take a couple minutes to update)
 
     add the generated build-apidox/libical.tag file to the github release
