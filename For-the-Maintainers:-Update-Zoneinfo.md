@@ -1,3 +1,7 @@
+### This page might be obsolete.
+
+Please refer to https://github.com/libical/libical/blob/master/docs/HOWTO-update-zoneinfo.md for up-to-date instructions.
+
 ### Intro ###
 
 This page describes how to use the vzic program to update the libical builtin zoneinfo database.
