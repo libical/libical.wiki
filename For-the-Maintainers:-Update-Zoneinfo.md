@@ -13,20 +13,20 @@ This page describes how to use the vzic program to update the libical builtin zo
         git clone git@github.com:libical/vzic.git
 
 2. Retrieve the most recent tzdata from IANA from http://www.iana.org/time-zones<br>
-    Look for a gzip-compressed tar file (a "tarball") named tzdata2022d.tar.gz, for example.<br>
+    Look for a gzip-compressed tar file (a "tarball") named tzdata2025c.tar.gz, for example.<br>
     Save the tarball into your Downloads folder.
 
 3. Uncompress and untar the "tarball" file into the vzic folder:
 
         cd vzic
-        mkdir tzdata2024b
-        cd tzdata2024b; tar xvfz ~/Downloads/tzdata2024b.tar.gz; cd ..
+        mkdir tzdata2025c
+        cd tzdata2025c; tar xvfz ~/Downloads/tzdata2025c.tar.gz; cd ..
 
 ### Building vzic ###
 
         cd vzic
         make clean
-        make -B OLSON_DIR=tzdata2024b CREATE_SYMLINK=0 IGNORE_TOP_LEVEL_LINK=0
+        make -B OLSON_DIR=tzdata2025c CREATE_SYMLINK=0 IGNORE_TOP_LEVEL_LINK=0
 
 pass PRODUCT_ID and TZID_PREFIX as necessary (shouldn't be) or you could edit the top-level Makefile
 
