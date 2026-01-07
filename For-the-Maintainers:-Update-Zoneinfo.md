@@ -32,7 +32,7 @@ pass PRODUCT_ID and TZID_PREFIX as necessary (shouldn't be) or you could edit th
 
 ### Running vzic ###
 
-        ./vzic
+        ./vzic --pure
 
 The output is placed in the zoneinfo subdirectory by default, but you can use the --output-dir options to set another toplevel output directory.
 
