@@ -9,7 +9,7 @@ This means:
 3. No [splint](http://www.splint.org) issues using -weak checking
 4. No serious [Coverity Scan](http://scan.coverity.com) issues
 5. No serious [scan-build](http://clang-analyzer.llvm.org/scan-build.html) issues
-6. No [Krazy](https://github.com/Krazy-collection/krazy) issues
+6. No static checking issues (see below)
 7. No failed regression tests
 8. Coding Style is very strictly enforced
 9. (A goal) API documentation must be complete
@@ -32,15 +32,15 @@ We use [Splint](https://www.splint.org) for lint checking our source code.  I'd 
 
 #### Static Analysis ####
 
-We're grateful to the good folks at [Coverity](https://coverity.com) for giving the FOSS world free access to their wonderful static analysis tool, Coverity Scan.  As a goal, I'd like to get the number of Coverity Scan issues down to zero.  It might take a few major releases to get there.
+We run these tools regularly to enforce code quality:
 
-[scan-build](http://clang-analyzer.llvm.org/scan-build.html) is also good for static analysis checking but I've seen quite some false positives.  Good for a free tool, however.
+* [splint](http://www.splint.org)
 
-By the way, [cppcheck](http://cppcheck.sourceforge.net) is another tool I like for static code analysis.  Occasionally we should run cppcheck as well.
+* [scan-build](http://clang-analyzer.llvm.org/scan-build.html)
 
-#### Krazy Analysis ####
+* [clang-tidy](https://clang.llvm.org/extra/clang-tidy/)
 
-[Krazy](https://github.com/Krazy-collection/krazy) is another static analysis tool, but it checks mostly for non-C specific stuff, like it ensures Copyrights and License headers, looks for spelling mistakes and also coding style problems. We must be 100% "Krazy clean".
+* [cppcheck](http://cppcheck.sourceforge.net) are tools we like for static code analysis.  Occas
 
 #### Coding Style ####
 
