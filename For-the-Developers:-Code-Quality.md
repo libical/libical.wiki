@@ -22,6 +22,10 @@ We want to be as portable as possible. We welcome ports to platforms we haven't 
 
 See the top-level CMakeLists.txt for the options we use for each compiler.  Expect those options to get stricter over time.  Feel free to suggest compiler options that increase our code quality.
 
+Since 4.0 we build using OpenSSF compiler-hardened options.  See [openssf-c.cmake](https://github.com/libical/libical/blob/4.0/cmake/modules/openssf-c.cmake) and [openssf-cpp.cmake](https://github.com/libical/libical/blob/4.0/cmake/modules/openssf-cpp.cmake).
+
+OpenSSF compiler-hardening options from https://best.openssf.org/Compiler-Hardening-Guides/Compiler-Options-Hardening-Guide-for-C-and-C++.
+
 #### Continuous Integration ####
 
 We use [Github Action](https://github.com/libical/libical/actions) to perform CI for libical.
@@ -34,13 +38,11 @@ We use [Splint](https://www.splint.org) for lint checking our source code.  I'd 
 
 We run these tools regularly to enforce code quality:
 
-* [splint](http://www.splint.org)
-
 * [scan-build](http://clang-analyzer.llvm.org/scan-build.html)
 
 * [clang-tidy](https://clang.llvm.org/extra/clang-tidy/)
 
-* [cppcheck](http://cppcheck.sourceforge.net) are tools we like for static code analysis.  Occas
+* [cppcheck](http://cppcheck.sourceforge.net) are tools we like for static code analysis.
 
 #### Coding Style ####
 
