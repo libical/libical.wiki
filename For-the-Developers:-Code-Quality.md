@@ -4,7 +4,7 @@
 
 This means:
 
-1. No build failures on supported platforms (obviously including our [Continuous Integration ("CI") systems](https://travis-ci.org/libical/libical)
+1. No build failures on supported platforms (obviously including our [Continuous Integration ("CI") systems](https://github.com/libical/libical/actions)
 2. No compiler warnings allowed using "strict" (strict being a relative term) compiler warning options
 3. No [splint](http://www.splint.org) issues using -weak checking
 4. No serious [Coverity Scan](http://scan.coverity.com) issues
@@ -24,8 +24,7 @@ See the top-level CMakeLists.txt for the options we use for each compiler.  Expe
 
 #### Continuous Integration ####
 
-We use [Travis](https://travis-ci.org/libical/libical) to perform CI for libical on Linux and OSX.
-For Windows we use the [Appveyor](https://ci.appveyor.com/project/winterz/libical) CI
+We use [Github Action](https://github.com/libical/libical/actions) to perform CI for libical.
 
 #### Lint Checking ####
 
